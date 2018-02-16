@@ -2,7 +2,7 @@ Before you follow any of the docs for your position, make sure you [sign in](./S
 
 ## Hash Flash
 
-- [Updating a Run with a Google Photos Link](./Updating-a-Run-with-a-Google-Photos-Link)
+- [Updating a Run’s Photos Link](./Updating-a-Run’s-Photos-Link)
 
 ## On Disk
 
