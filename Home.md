@@ -4,6 +4,10 @@ Before you follow any of the docs for your position, make sure you [sign in](./S
 
 - [Updating a Run with a Google Photos Link](./Updating-a-Run-with-a-Google-Photos-Link)
 
+## On Disk
+
+- [Adding Hashers](./Adding-Hashers)
+
 ## On Sec
 
 - [Uploading Snoozes](./Uploading-Snoozes)
