@@ -1,4 +1,4 @@
-Welcome to the lbh3.org documentation!
+Before you follow any of the docs for your position, make sure you [sign in](./Signing-In) to [lbh3.org](https://www.lbh3.org/) and have your account verified by IFMD.
 
 ## Hash Flash
 
