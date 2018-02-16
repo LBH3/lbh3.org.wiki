@@ -1,1 +1,1 @@
-Welcome to the lbh3.org wiki!
+Welcome to the lbh3.org documentation!
