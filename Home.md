@@ -10,6 +10,7 @@ Before you follow any of the docs for your position, make sure you [sign in](./S
 - [Early Warning Report](./Early-Warning-Report)
 - [Email List](./Email-List)
 - [Pre-Trail Attendance Sheet](./Pre-Trail-Attendance-Sheet)
+- [Updating a Run’s Stats](./Updating-a-Run’s-Stats)
 - [Viewing & Editing Hashers](/Viewing-&-Editing-Hashers)
 
 ## On Sec
