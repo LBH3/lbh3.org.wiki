@@ -6,7 +6,7 @@ Then, once you’re signed in and verified:
 
 ## 2. Enter text into the search field and then click _Search_.
 
-The search field will find hashers whose hash name, first name, or last name matches what you entered. For example, if you search for _pen_, it will find hashers that have _penis_ in their hash name or hashers with _pen_ in their first or last name, such as _Spencer_, _Pendleton_, etc.
+The search field will find hashers whose hash name, first name, last name, or email address matches what you entered. For example, if you search for _pen_, it will find hashers that have _penis_ in their hash name or hashers with _pen_ in their first or last name, such as _Spencer_, _Pendleton_, etc. Only exact matches will be found for email addresses, so _pen_ will not find _pen@gmail.com_.
 
 ## 3. Click on the name of the hasher you would like to see.
 
