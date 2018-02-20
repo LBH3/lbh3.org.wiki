@@ -19,4 +19,4 @@ Before you follow any of the docs for your position, make sure you [sign in](./S
 
 ## Trailmasters
 
-- [Editing the Hareline](./Editing-the-Hareline)
+- [Updating the Hareline](./Updating-the-Hareline)
