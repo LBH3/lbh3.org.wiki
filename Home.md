@@ -1,4 +1,4 @@
-Before you follow any of the docs for your position, make sure you [sign in](./Signing-In) to [lbh3.org](https://www.lbh3.org/) and have your account verified by IFMD.
+Before you follow any of the docs for your position, make sure you [sign in](./Signing-In) to [lbh3.org](https://www.lbh3.org/) and have your account verified by IFMD. After your account has been verified, you will have special [permissions](./Permissions) on the website.
 
 ## Hash Flash
 
