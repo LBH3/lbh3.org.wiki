@@ -8,6 +8,7 @@ Bored members are given access to special abilities and data on the site. This i
 - Editing future runs
 - Editing past runs
 - Managing the website’s users
+- Viewing each run’s attendance
 - Viewing the email list
 - Viewing the hash directory
 - Viewing old data from FileMaker
@@ -17,6 +18,7 @@ Below is a list of the permissions each Bored position has:
 ## Hash Cash
 
 - Editing hashers’ info
+- Viewing each run’s attendance
 - Viewing the hash directory
 
 ## Hash Flash
@@ -33,6 +35,7 @@ Below is a list of the permissions each Bored position has:
 - Viewing the email list
 - Viewing the hash directory
 - Viewing old data from FileMaker
+- Viewing each run’s attendance
 
 ## On Disk
 
@@ -42,11 +45,13 @@ Below is a list of the permissions each Bored position has:
 - Viewing the email list
 - Viewing the hash directory
 - Viewing old data from FileMaker
+- Viewing each run’s attendance
 
 ## On Sec
 
 - Updating runs with the Snooze
 - Viewing the hash directory
+- Viewing each run’s attendance
 
 ## Trailmasters
 
