@@ -61,3 +61,9 @@ Below is a list of the permissions each Bored position has:
 ## Webmaster
 
 The webmaster has access to everything on the site.
+
+## Sign-in hashers
+
+Additionally, anyone who has signed into the site _and_ had their Google account linked to hash name in our database is eligible to see the following additional info:
+
+- Patches for every run
