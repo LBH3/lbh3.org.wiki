@@ -66,4 +66,5 @@ The webmaster has access to everything on the site.
 
 Additionally, anyone who has signed into the site _and_ had their Google account linked to hash name in our database is eligible to see the following additional info:
 
-- Patches for every run
+- Additional details for every run, including visitors, returners, patches, etc.
+- Attendance for runs they also attended
