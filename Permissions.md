@@ -62,9 +62,13 @@ Below is a list of the permissions each Bored position has:
 
 The webmaster has access to everything on the site.
 
-## Sign-in hashers
+## Signed-in hashers
 
 Additionally, anyone who has signed into the site _and_ had their Google account linked to hash name in our database is eligible to see the following additional info:
 
 - Additional details for every run, including visitors, returners, patches, etc.
 - Attendance for runs they also attended
+
+## Upcuming changes
+
+Soon, you will be required to sign into the site and have your account verified before being able to see the links to our Snooze and photos. This will be the same [sign in](./Signing-In) process that the Bored uses; hashers will need to sign in, let IFMD know that they’d like their email matched with their info in the directory, and then they will be able to access their own info and the photos & Snooze for each run they’ve attended.
