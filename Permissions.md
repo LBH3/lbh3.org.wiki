@@ -56,6 +56,7 @@ Below is a list of the permissions each Bored position has:
 ## Trailmasters
 
 - Editing future runs
+- Viewing each run’s attendance
 - Viewing the hash directory
 
 ## Webmaster
