@@ -21,7 +21,7 @@ The top part of the edit page has the run’s basic info. Some of this is alread
 - Reason for the Hashit
 - Any additional notes
 
-Once you’ve changed these fields, click _Edit run_ to save your changes. __The run’s mileage must be entered before filling out the attendance.__
+Once you’ve changed these fields, click _Edit run_ to save your changes.
 
 ### Attendance
 
