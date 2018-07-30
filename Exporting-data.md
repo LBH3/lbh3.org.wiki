@@ -1,5 +1,7 @@
 Hash Cash, Hash Historian, & Trailmasters can export data from the website to CSV files, which can be opened in Excel, Numbers, etc.
 
+**It cannot be stressed enough how sensitive this data is. Privacy laws around the world govern how it is stored, transmitted, and used. Do not download it unnecessarily. Permanently delete it from your computer after using it. Do not share it with anyone else.**
+
 Before following any of the steps below, you’ll need to [sign in](./Signing-In) and have your account verified by IFMD.
 
 Then, once you’re signed in and verified:
