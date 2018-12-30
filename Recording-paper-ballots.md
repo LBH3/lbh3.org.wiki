@@ -4,7 +4,7 @@ Then, once you’re signed in and verified:
 
 ## 1. Go to https://www.lbh3.org/ and click on the current election
 
-![Home page with the 2018 election](https://user-images.githubusercontent.com/10070176/50552388-f342dc00-0c46-11e9-9dbc-b315a803e3b2.png)
+![Home page with the 2018 election](https://user-images.githubusercontent.com/10070176/50552548-8e898080-0c4a-11e9-8b7f-eabca1cbeeda.png)
 
 ## 2. Click the Ballots link near the top right
 
