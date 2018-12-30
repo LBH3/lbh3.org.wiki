@@ -4,7 +4,7 @@ Before I’m Fucking Matt Damon can set up the online ballots, you’ll need to 
 
 ## 2. Change the “Key Size” to 2048 bit and click “Generate New Keys”
 
-After generating new keys, you’ll see the **Private Key** and **Public Key** fields update.
+After generating new keys, you’ll see the **Private Key** and **Public Key** fields update:
 
 ![Generating 2048 bit keys](https://user-images.githubusercontent.com/10070176/50550446-d6e27780-0c25-11e9-83af-95a31dca19fe.gif)
 
@@ -12,9 +12,11 @@ After generating new keys, you’ll see the **Private Key** and **Public Key** f
 
 Save both keys somewhere safe! A file on your computer, an email to yourself, whatever works for you. If either of these keys are lost, then everyone’s votes will be lost.
 
-Note that the keys are long, especially the private key one, so you’ll need to copy all the text in both those fields.
+Note that the keys are long, especially the private key, so you’ll need to scroll to copy all the text in both those fields.
 
 ## 4. Send just the public key to I’m Fucking Matt Damon
+
+You can email him at webmaster@lbh3.org
 
 The public key will look something like this:
 
