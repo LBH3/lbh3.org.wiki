@@ -1,0 +1,4 @@
+- [Before the election starts](./Before-the-election-starts)
+- [Checking who is eligible to vote](./Checking-who-is-eligible-to-vote)
+- [Recording paper ballots](./Recording-paper-ballots)
+- [Counting the results](./Counting-the-results)
