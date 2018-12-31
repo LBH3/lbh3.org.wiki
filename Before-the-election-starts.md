@@ -10,7 +10,7 @@ After generating new keys, you’ll see the **Private Key** and **Public Key** f
 
 ## 3. Copy the text in the **Private Key** and **Public Key** fields and store them somewhere safe
 
-Save both keys somewhere safe! A file on your computer, an email to yourself, whatever works for you. If either of these keys are lost, then everyone’s votes will be lost.
+Save both keys somewhere safe! I suggest sending both keys in an email to yourself (or someone else who can help count ballots), but you can do whatever works for you. If either of these keys are lost, then everyone’s votes will be lost (seriously, there’s no way to recover the ballots if the keys are lost).
 
 Note that the keys are long, especially the private key, so you’ll need to scroll to copy all the text in both those fields.
 
