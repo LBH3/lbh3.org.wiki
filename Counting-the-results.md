@@ -6,7 +6,7 @@ Then, once you’re signed in and verified:
 
 ![Home page with the 2018 election](https://user-images.githubusercontent.com/10070176/50552548-8e898080-0c4a-11e9-8b7f-eabca1cbeeda.png)
 
-## 2. Click the Results link near the top right
+## 2. Click the Results link towards the top of the page
 
 ![Results page](https://user-images.githubusercontent.com/10070176/50552526-22a71800-0c4a-11e9-86cb-3ea44e96e98d.png)
 
