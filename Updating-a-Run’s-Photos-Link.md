@@ -48,22 +48,22 @@ Once you’re signed in and verified:
 
 ### 1. Click the [Past Runs](https://www.lbh3.org/events/) link in the top navigation.
 
-![edit-run-1](https://user-images.githubusercontent.com/10070176/69907930-414eeb00-1394-11ea-81d5-0d8fb13ee537.png)
+![edit-run-1](https://user-images.githubusercontent.com/10070176/107856361-836b1d80-6ddc-11eb-920b-e7567f393dd9.png)
 
 ### 2. Scroll down on the [Past Runs](https://www.lbh3.org/events/) page to the trail you want to add photos to, then click on the trail’s date.
 
-![edit-run-2](https://user-images.githubusercontent.com/10070176/69907931-41e78180-1394-11ea-9479-803aeed42bf0.png)
+![edit-run-2](https://user-images.githubusercontent.com/10070176/107856362-849c4a80-6ddc-11eb-82bd-5fae77be7971.png)
 
 ### 3. Click the “Edit” link underneath the run’s title at the top of the page.
 
-![edit-run-3](https://user-images.githubusercontent.com/10070176/69907932-41e78180-1394-11ea-8f42-877923c7cf0c.png)
+![edit-run-3](https://user-images.githubusercontent.com/10070176/107856363-849c4a80-6ddc-11eb-9e32-af642ad8e3f8.png)
 
 ### 4. Paste the link you get from Google Photos when you share an album into the “Photos URL” field.
 
-![edit-run-4](https://user-images.githubusercontent.com/10070176/69907934-42801800-1394-11ea-85bc-3058481632ba.png)
+![edit-run-4](https://user-images.githubusercontent.com/10070176/107856365-8534e100-6ddc-11eb-8647-f60d0e7dead2.png)
 
 ### 5. Click the “Save” button.
 
 You’ll see a green success message after the run has been saved.
 
-![edit-run-5](https://user-images.githubusercontent.com/10070176/69907935-42801800-1394-11ea-9e57-b66a4d905efc.png)
+![edit-run-5](https://user-images.githubusercontent.com/10070176/107856366-85cd7780-6ddc-11eb-85d4-47ea0fca2003.png)
