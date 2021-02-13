@@ -1,5 +1,11 @@
 Before following any of the steps below, you’ll need to [sign in](./Signing-In) and have your account verified by IFMD.
 
+This page goes over a few primary actions:
+
+- [Signing into the brand account](#signing-into-the-brand-account)
+- [Getting an album’s share link](#getting-an-albums-share-link)
+- [Adding a link on lbh3.org](#adding-a-link-on-lbh3org)
+
 ## Signing into the brand account
 
 ### 1. Go to [Google’s Brand Accounts page](https://myaccount.google.com/brandaccounts)
