@@ -6,6 +6,7 @@ Before you follow any of the docs for your position, make sure you [sign in](./S
 
 ## Hash Cash
 
+- [Pre-Trail Attendance Sheet](./Pre-Trail-Attendance-Sheet)
 - [Viewing & Editing Hashers](./Viewing-&-Editing-Hashers)
 - [Exporting data](./Exporting-data)
 
