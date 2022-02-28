@@ -6,19 +6,25 @@ This page goes over a few primary actions:
 - [Getting an album’s share link](#getting-an-albums-share-link)
 - [Adding a link on lbh3.org](#adding-a-link-on-lbh3org)
 
-## Signing into the brand account
+## Signing into the [brand account](https://myaccount.google.com/brandaccounts)
 
-### 1. Go to [Google’s Brand Accounts page](https://myaccount.google.com/brandaccounts)
+### 1. Go to [Google Photos](https://photos.google.com/login)
 
-### 2. Click on the Long Beach Hash House Harriers brand account
+Sign into your Google account.
 
-![brand-account-1](https://user-images.githubusercontent.com/10070176/69907928-414eeb00-1394-11ea-8a1c-d307479e13c6.png)
+![brand-account-1](https://user-images.githubusercontent.com/10070176/156016242-bf07e73a-cb8b-4884-96e4-7b97a9c2047b.png)
 
-### 3. Click on the Google Photos logo
+### 2. Click on your profile picture towards the upper right
 
-You should now be signed into the LBH3 brand account on Google Photos.
+![brand-account-2](https://user-images.githubusercontent.com/10070176/156016247-401dd3ec-8154-4f1c-b703-00f324f931ec.png)
 
-![brand-account-2](https://user-images.githubusercontent.com/10070176/69907929-414eeb00-1394-11ea-990e-723133399ed1.png)
+### 3. Click on the Long Beach Hash House Harriers brand account.
+
+![brand-account-3](https://user-images.githubusercontent.com/10070176/156016256-aa9e2676-276c-47bc-8ed8-a6162f397b4b.png)
+
+### 4. You should now be signed into the LBH3 brand account on Google Photos
+
+![brand-account-4](https://user-images.githubusercontent.com/10070176/156016259-668f4b79-d7d0-4f1f-891e-67ae9d626553.png)
 
 ## Getting an album’s share link
 
