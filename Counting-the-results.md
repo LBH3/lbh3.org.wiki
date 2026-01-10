@@ -2,15 +2,15 @@ Before following any of the steps below, you’ll need to [sign in](./Signing-In
 
 Then, once you’re signed in and verified:
 
-## 1. Go to https://www.lbh3.org/ and click on the current election
+## 1. Go to https://www.lbh3.org and sign in
 
-![Home page with the 2018 election](https://user-images.githubusercontent.com/10070176/50552548-8e898080-0c4a-11e9-8b7f-eabca1cbeeda.png)
+## 2. Go to https://www.lbh3.org/erections/2025/
 
-## 2. Click the Results link towards the top of the page
+## 3. Click the Results link towards the top of the page
 
 ![Results page](https://user-images.githubusercontent.com/10070176/50552526-22a71800-0c4a-11e9-86cb-3ea44e96e98d.png)
 
-## 3. Paste the private key into the text area and click Decrypt
+## 4. Paste the private key into the text area and click Decrypt
 
 After a little while, the page will update to show you the election results.
 
