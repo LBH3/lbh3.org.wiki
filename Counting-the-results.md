@@ -6,7 +6,7 @@ Then, once you’re signed in and verified:
 
 ## 2. Go to https://www.lbh3.org/erections/2025/
 
-## 3. Click the Results link towards the top of the page
+## 3. Click the [Results link](https://www.lbh3.org/erections/2025/results/) towards the top of the page
 
 ![Results page](https://user-images.githubusercontent.com/10070176/50552526-22a71800-0c4a-11e9-86cb-3ea44e96e98d.png)
 
